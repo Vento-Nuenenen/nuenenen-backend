@@ -42,6 +42,10 @@
     },
     "ActionButtonLink": {
       "type": "string"
+    },
+    "ShowSectionsInMenu": {
+      "type": "boolean",
+      "default": false
     }
   }
 }
